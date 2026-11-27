@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EventSync membantu menemukan UMKM, vendor, dan perlengkapan untuk acara.">
+  <title>EventSync — Acara berkesan, berawal dari sini.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#beranda" aria-label="EventSync beranda">event<span>sync</span></a>
+      <button class="menu-toggle" type="button" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a class="active" href="#beranda">Beranda</a>
+        <a href="#vendor">UMKM &amp; Vendor</a>
+        <a href="#perlengkapan">Sewa Perlengkapan</a>
+        <a href="#tentang">Tentang Kami</a>
+      </nav>
+      <a class="button button-primary nav-contact" href="#kontak">Hubungi Kami ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="container">
+        <div class="hero-main">
+          <div class="hero-copy">
+            <span class="eyebrow-pill">DARI USAHA LOKAL, UNTUK ACARAMU</span>
+            <h1>Acara berkesan,<br>berawal dari sini.</h1>
+            <p>Temukan UMKM, vendor, dan perlengkapan yang tepat.<br class="desktop-break"> Satu tempat untuk mewujudkan acara versimu.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#vendor">Jelajahi vendor</a>
+              <a class="button button-outline" href="#perlengkapan">Sewa perlengkapan</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <img src="assets/images/tenant-festival.jpg" alt="Suasana bazar UMKM di area taman">
+            <div class="floating-note">
+              <strong>Lokal punya cerita.</strong>
+              <span>Jadikan bagian dari acaramu.</span>
+            </div>
+          </div>
+        </div>
+        <form class="search-panel" id="search-form">
+          <label class="search-field">
+            <span>Apa yang kamu cari?</span>
+            <span class="input-wrap"><span class="search-icon">⌕</span><input id="search-query" type="search" placeholder="Catering, dekorasi, sound system..." autocomplete="off"></span>
+          </label>
+          <label class="search-field location-field">
+            <span>Lokasi acara</span>
+            <span class="input-wrap"><span class="pin-icon">◎</span>
+              <select id="search-location" aria-label="Pilih lokasi acara">
+                <option value="">Semua lokasi</option>
+                <option>Jakarta</option><option>Bandung</option><option>Depok</option><option>Tangerang</option><option>Bogor</option>
+              </select>
+            </span>
+          </label>
+          <button class="button button-primary search-button" type="submit">Cari sekarang</button>
+        </form>
+        <p class="search-caption" id="search-feedback">Mulai dari ide kecil, jadi momen yang berarti.</p>
+      </div>
+    </section>
+
+    <section class="categories-section">
+      <div class="container">
+        <div class="section-heading compact-heading">
+          <h2>Semua kebutuhan, satu tempat.</h2>
+          <p>Jelajahi berdasarkan kategori</p>
+        </div>
+        <div class="category-grid">
+          <a class="category-card" href="#vendor"><span class="category-icon">♜</span><span>Kuliner &amp; Catering</span></a>
+          <a class="category-card" href="#vendor"><span class="category-icon">✿</span><span>Dekorasi</span></a>
+          <a class="category-card" href="#vendor"><span class="category-icon">▣</span><span>Foto &amp; Video</span></a>
+          <a class="category-card" href="#vendor"><span class="category-icon">♧</span><span>Produk UMKM</span></a>
+          <a class="category-card" href="#perlengkapan"><span class="category-icon">▣</span><span>Sound &amp; Lighting</span></a>
+          <a class="category-card" href="#perlengkapan"><span class="category-icon">⌁</span><span>Tenda &amp; Furnitur</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="listing-section" id="vendor">
+      <div class="container">
+        <div class="section-topline">TEMUKAN PARTNER ACARAMU</div>
+        <div class="section-title-row">
+          <div class="section-heading">
+            <h2>Usaha lokal, kualitas maksimal.</h2>
+            <p>Dari hidangan istimewa hingga detail dekorasi yang bermakna.</p>
+          </div>
+          <a class="text-link" href="#kontak">Lihat semua vendor ↗</a>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" data-search="dapur rasa nusantara kuliner catering bandung">
+            <div class="product-image"><img src="assets/images/vendor-kuliner.jpg" alt="Sajian kuliner untuk acara"><span class="image-tag">Kuliner &amp; Catering</span></div>
+            <div class="product-content">
+              <h3>Dapur Rasa Nusantara</h3><p class="location">Bandung, Jawa Barat</p>
+              <p class="description">Menu rumahan untuk setiap perayaan.</p>
+              <div class="product-bottom"><div><small>Mulai</small><strong>Rp35.000 <small>/ porsi</small></strong></div><a href="#kontak">Lihat detail ↗</a></div>
+            </div>
+          </article>
+          <article class="product-card" data-search="ruang rangkai dekorasi jakarta selatan">
+            <div class="product-image"><img src="assets/images/vendor-dekorasi.avif" alt="Dekorasi meja acara outdoor"><span class="image-tag">Dekorasi</span></div>
+            <div class="product-content">
+              <h3>Ruang Rangkai</h3><p class="location">Jakarta Selatan, DKI Jakarta</p>
+              <p class="description">Dekorasi hangat untuk momen spesial.</p>
+              <div class="product-bottom"><div><small>Mulai</small><strong>Rp1.500.000 <small>/ paket</small></strong></div><a href="#kontak">Lihat detail ↗</a></div>
+            </div>
+          </article>
+          <article class="product-card" data-search="anyam karya produk umkm yogyakarta">
+            <div class="product-image"><img src="assets/images/vendor-umkm.jpg" alt="Produk kerajinan anyaman lokal"><span class="image-tag">Produk UMKM</span></div>
+            <div class="product-content">
+              <h3>Karya Kerajinan Tangan</h3><p class="location">Yogyakarta, DI Yogyakarta</p>
+              <p class="description">Souvenir buatan tangan, penuh cerita.</p>
+              <div class="product-bottom"><div><small>Mulai</small><strong>Rp25.000 <small>/ produk</small></strong></div><a href="#kontak">Lihat detail ↗</a></div>
+            </div>
+          </article>
+        </div>
+        <p class="section-footnote">Pilihan mitra dan harga di atas merupakan contoh untuk konsep desain.</p>
+      </div>
+    </section>
+
+    <section class="listing-section rental-section" id="perlengkapan">
+      <div class="container">
+        <div class="section-topline">LENGKAPI SETIAP MOMEN</div>
+        <div class="section-title-row">
+          <div class="section-heading">
+            <h2>Sewa praktis, acara makin siap.</h2>
+            <p>Perlengkapan yang kamu butuhkan, tanpa harus membeli semuanya.</p>
+          </div>
+          <a class="text-link" href="#kontak">Lihat perlengkapan ↗</a>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-image"><img src="assets/images/rental-audio.jpg" alt="Paket sound system"><span class="image-tag">Audio</span></div>
+            <div class="product-content">
+              <h3>Paket Sound System</h3><p class="location">2 speaker aktif + mixer + 2 mikrofon</p>
+              <p class="description">Gema Audio · Bandung</p>
+              <div class="product-bottom"><div><strong>Rp750.000 <small>/ hari</small></strong></div><a href="#kontak">Lihat detail ↗</a></div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="assets/images/rental-tenda.jpg" alt="Tenda putih untuk acara"><span class="image-tag">Tenda</span></div>
+            <div class="product-content">
+              <h3>Tenda Kerucut 3 × 3 m</h3><p class="location">Tenda putih + rangka + pemasangan</p>
+              <p class="description">Teduh Event · Bandung</p>
+              <div class="product-bottom"><div><strong>Rp350.000 <small>/ hari</small></strong></div><a href="#kontak">Lihat detail ↗</a></div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="assets/images/rental-kursi.webp" alt="Kursi Tiffany putih"><span class="image-tag">Furnitur</span></div>
+            <div class="product-content">
+              <h3>Kursi Tiffany Putih</h3><p class="location">Kursi elegan · bahan duduk</p>
+              <p class="description">Ruang Sewa · Jakarta</p>
+              <div class="product-bottom"><div><strong>Rp20.000 <small>/ unit/hari</small></strong></div><a href="#kontak">Lihat detail ↗</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps-section">
+      <div class="container">
+        <div class="section-topline">DARI RENCANA KE PERAYAAN</div>
+        <div class="section-heading"><h2>Lebih mudah dalam tiga langkah.</h2></div>
+        <div class="steps-grid">
+          <article class="step-card"><span class="step-number">01</span><h3>Temukan yang cocok</h3><p>Cari vendor atau perlengkapan berdasarkan kebutuhan dan lokasi acaramu.</p></article>
+          <article class="step-card"><span class="step-number">02</span><h3>Kenali setiap detail</h3><p>Lihat produk, layanan, serta harga sewa. Bandingkan pilihan sesuai rencanamu.</p></article>
+          <article class="step-card"><span class="step-number">03</span><h3>Terhubung langsung</h3><p>Hubungi penyedia untuk diskusi kebutuhan, cek ketersediaan, dan sepakati pesanan.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section container" id="tentang">
+      <div class="about-panel">
+        <div class="about-title"><span class="section-topline">TENTANG EVENTSYNC</span><h2>Acara tumbuh.<br>Usaha lokal ikut maju.</h2><a class="text-link" href="#kontak">Kenali EventSync lebih dekat ↗</a></div>
+        <div class="about-copy">
+          <p>Kami mempertemukan ide acaramu dengan potensi usaha lokal. Dari UMKM kreatif hingga penyedia perlengkapan, EventSync hadir agar kolaborasi jadi lebih dekat dan mudah.</p>
+          <div><strong>Untuk penyelenggara acara</strong><span>Temukan kebutuhan acara dalam satu direktori.</span></div>
+          <div><strong>Untuk UMKM &amp; penyedia jasa</strong><span>Buka peluang kolaborasi dan jangkau pelanggan baru.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="join-section container" id="kontak">
+      <div class="join-panel">
+        <div><span class="section-topline">LOKAL BERTEMU PELUANG</span><h2>Punya usaha?<br>Mari tumbuh bersama.</h2><p>Perkenalkan produk, jasa, atau perlengkapanmu kepada<br class="desktop-break"> mereka yang sedang merencanakan momen istimewa.</p></div>
+        <div class="join-actions"><a class="button button-light" href="mailto:halo@eventsync.id">Daftarkan usaha kamu ↗</a><a class="join-help" href="mailto:halo@eventsync.id">Butuh bantuan? Hubungi kami ↗</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a class="brand" href="#beranda">event<span>sync</span></a><p>Menghubungkan usaha lokal<br>dengan momen istimewamu.</p></div>
+        <div><strong>Jelajahi</strong><a href="#vendor">UMKM &amp; Vendor</a><a href="#perlengkapan">Sewa Perlengkapan</a></div>
+        <div><strong>EventSync</strong><a href="#tentang">Tentang Kami</a><a href="#tentang">Informasi Layanan</a></div>
+        <div><strong>Hubungi Kami</strong><a href="https://wa.me/" target="_blank" rel="noreferrer">WhatsApp ↗</a><a href="mailto:halo@eventsync.id">Email ↗</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 EventSync. Bersama, dukung usaha lokal.</span><span>Konsep desain · Konten mitra dan harga merupakan contoh.</span></div>
+    </div>
+  </footer>
+</body>
+</html>
