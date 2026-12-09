@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EventSync — direktori penyewaan perlengkapan event, mulai dari sound system, tenda, hingga furnitur.">
+
+  <title>Penyewaan Perlengkapan | EventSync</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+
+      <a class="brand" href="index.html">
+        event<span>sync</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Buka menu"
+        aria-expanded="false"
+        aria-controls="main-navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="main-navigation" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a>
+        <a href="vendor.html">UMKM &amp; Vendor</a>
+        <a href="perlengkapan.html" class="active" aria-current="page">Sewa Perlengkapan</a>
+        <a href="tentang.html">Tentang Kami</a>
+      </nav>
+
+      <a class="button button-primary nav-contact" href="kontak.html">
+        Hubungi Kami ↗
+      </a>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="container">
+
+        <span class="section-topline">
+          PENYEWAAN PERLENGKAPAN EVENT
+        </span>
+
+        <h1>Perlengkapan tepat,<br>acara makin siap.</h1>
+
+        <p>
+          Temukan perlengkapan event dan informasi harga sewa
+          dari berbagai penyedia.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- RENTAL DIRECTORY -->
+    <section class="section">
+      <div class="container">
+
+        <!-- FILTER -->
+        <form class="filter-panel" id="filter-form">
+
+          <label class="search-field" for="filter-query">
+            <span>Pencarian</span>
+            <input
+              id="filter-query"
+              type="search"
+              placeholder="Cari sound system, tenda, kursi...">
+          </label>
+
+          <label class="search-field" for="filter-category">
+            <span>Kategori</span>
+            <select id="filter-category">
+              <option value="">Semua kategori</option>
+              <option value="Audio">Audio</option>
+              <option value="Tenda">Tenda</option>
+              <option value="Furnitur">Furnitur</option>
+            </select>
+          </label>
+
+          <label class="search-field" for="filter-location">
+            <span>Lokasi</span>
+            <select id="filter-location">
+              <option value="">Semua lokasi</option>
+              <option value="Bandung">Bandung</option>
+              <option value="Jakarta">Jakarta</option>
+            </select>
+          </label>
+
+          <button class="button button-primary" type="submit">
+            Terapkan Filter
+          </button>
+
+        </form>
+
+        <!-- RESULT TITLE -->
+        <div class="section-title-row">
+          <div class="section-heading">
+            <h2>Daftar Perlengkapan</h2>
+            <p id="result-count" aria-live="polite">
+              Menampilkan 3 pilihan perlengkapan.
+            </p>
+          </div>
+        </div>
+
+        <!-- PRODUCT LIST A.Sistem-->
+        <div class="product-grid" id="directory-list">
+
+          <!-- PRODUCT 1 -->
+          <article
+            class="product-card"
+            data-category="Audio"
+            data-location="Bandung"
+            data-search="paket sound system speaker mixer mikrofon audio">
+
+            <a class="product-image" href="detail-audiosistem.html">
+              <img
+                src="rental-audio.jpg"
+                alt="Paket sound system untuk acara"
+                loading="lazy">
+
+              <span class="image-tag">Audio</span>
+            </a>
+
+            <div class="product-content">
+
+              <h3>Paket Sound System</h3>
+
+              <p class="location">
+                2 speaker aktif + mixer + 2 mikrofon
+              </p>
+
+              <p class="description">
+                Gema Audio · Bandung
+              </p>
+
+              <div class="product-bottom">
+                <strong>
+                  Rp750.000 <small>/ hari</small>
+                </strong>
+
+                <a href="detail-audiosistem.html">
+                  Detail ↗
+                </a>
+              </div>
+
+            </div>
+          </article>
+
+          <!-- PRODUCT 2 R.Tenda -->
+          <article
+            class="product-card"
+            data-category="Tenda"
+            data-location="Bandung"
+            data-search="tenda kerucut putih rangka event">
+
+            <a class="product-image" href="detail-tenda.html">
+              <img
+                src="rental-tenda.jpg"
+                alt="Tenda kerucut putih ukuran 3 x 3 meter"
+                loading="lazy">
+
+              <span class="image-tag">Tenda</span>
+            </a>
+
+            <div class="product-content">
+
+              <h3>Tenda Kerucut 3 × 3 m</h3>
+
+              <p class="location">
+                Tenda putih + rangka + pemasangan
+              </p>
+
+              <p class="description">
+                Teduh Event · Bandung
+              </p>
+
+              <div class="product-bottom">
+                <strong>
+                  Rp350.000 <small>/ hari</small>
+                </strong>
+
+                <a href="detail-tenda.html">
+                  Detail ↗
+                </a>
+              </div>
+
+            </div>
+          </article>
+
+          <!-- PRODUCT 3 V.KU -->
+          <article
+            class="product-card"
+            data-category="Furnitur"
+            data-location="Jakarta"
+            data-search="kursi tiffany putih furnitur kursi">
+
+            <a class="product-image" href="detail-kursi.html">
+              <img
+                src="rental-kursi.webp"
+                alt="Kursi Tiffany berwarna putih"
+                loading="lazy">
+
+              <span class="image-tag">Furnitur</span>
+            </a>
+
+            <div class="product-content">
+
+              <h3>Kursi Tiffany Putih</h3>
+
+              <p class="location">
+                Kursi elegan dengan bantalan duduk
+              </p>
+
+              <p class="description">
+                Ruang Sewa · Jakarta
+              </p>
+
+              <div class="product-bottom">
+                <strong>
+                  Rp20.000 <small>/ unit/hari</small>
+                </strong>
+
+                <a href="detail-kursi.html">
+                  Detail ↗
+                </a>
+              </div>
+
+            </div>
+          </article>
+
+        </div>
+
+        <!-- EMPTY STATE -->
+        <p class="empty-state" id="empty-state" hidden>
+          Belum ada perlengkapan yang sesuai.
+          Coba ubah kata kunci atau filter.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            event<span>sync</span>
+          </a>
+
+          <p>
+            Menghubungkan usaha lokal<br>
+            dengan momen istimewamu.
+          </p>
+        </div>
+
+        <div>
+          <strong>Jelajahi</strong>
+          <a href="vendor.html">Direktori UMKM &amp; Vendor</a>
+          <a href="perlengkapan.html">Penyewaan Perlengkapan</a>
+        </div>
+
+        <div>
+          <strong>EventSync</strong>
+          <a href="tentang.html">Profil EventSync</a>
+          <a href="tentang.html#layanan">Informasi Layanan</a>
+        </div>
+
+        <div>
+          <strong>Hubungi Kami</strong>
+
+          <a
+            href="https://wa.me/6285778013564"
+            target="_blank"
+            rel="noopener noreferrer">
+            WhatsApp ↗
+          </a>
+
+          <a href="mailto:halo@eventsync.id">
+            Email ↗
+          </a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>
+          © 2026 EventSync. Bersama, dukung usaha lokal.
+        </span>
+
+        <span>
+          Konten mitra dan harga merupakan contoh.
+        </span>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>

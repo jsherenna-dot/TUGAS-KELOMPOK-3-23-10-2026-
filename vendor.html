@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EventSync — direktori UMKM, vendor, dan penyewaan perlengkapan acara.">
+
+  <title>Direktori UMKM & Vendor | EventSync</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+
+      <a class="brand" href="index.html">
+        event<span>sync</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Buka menu"
+        aria-expanded="false"
+        aria-controls="main-navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="main-navigation" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a>
+        <a href="vendor.html" class="active" aria-current="page">UMKM &amp; Vendor</a>
+        <a href="perlengkapan.html">Sewa Perlengkapan</a>
+        <a href="tentang.html">Tentang Kami</a>
+      </nav>
+
+      <a class="button button-primary nav-contact" href="kontak.html">
+        Hubungi Kami ↗
+      </a>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-topline">DIREKTORI UMKM &amp; VENDOR</span>
+
+        <h1>Temukan partner<br>terbaik untuk acaramu.</h1>
+
+        <p>
+          Jelajahi usaha lokal berdasarkan kategori,
+          kebutuhan, dan lokasi.
+        </p>
+      </div>
+    </section>
+
+    <!-- DIRECTORY -->
+    <section class="section">
+      <div class="container">
+
+        <!-- FILTER -->
+        <form class="filter-panel" id="filter-form">
+
+          <label class="search-field" for="filter-query">
+            <span>Pencarian</span>
+            <input
+              id="filter-query"
+              type="search"
+              placeholder="Cari nama UMKM, produk, atau jasa...">
+          </label>
+
+          <label class="search-field" for="filter-category">
+            <span>Kategori</span>
+            <select id="filter-category">
+              <option value="">Semua kategori</option>
+              <option value="Kuliner">Kuliner</option>
+              <option value="Dekorasi">Dekorasi</option>
+              <option value="Produk UMKM">Produk UMKM</option>
+            </select>
+          </label>
+
+          <label class="search-field" for="filter-location">
+            <span>Lokasi</span>
+            <select id="filter-location">
+              <option value="">Semua lokasi</option>
+              <option value="Bandung">Bandung</option>
+              <option value="Jakarta">Jakarta</option>
+              <option value="Yogyakarta">Yogyakarta</option>
+            </select>
+          </label>
+
+          <button class="button button-primary" type="submit">
+            Terapkan Filter
+          </button>
+
+        </form>
+
+        <!-- RESULT TITLE -->
+        <div class="section-title-row">
+          <div class="section-heading">
+            <h2>Daftar UMKM &amp; Vendor</h2>
+            <p id="result-count" aria-live="polite">
+              Menampilkan 3 mitra pilihan.
+            </p>
+          </div>
+        </div>
+
+        <!-- VENDOR LIST -->
+        <div class="product-grid" id="directory-list">
+
+          <!-- VENDOR 1 -->
+          <article
+            class="product-card"
+            data-category="Kuliner"
+            data-location="Bandung"
+            data-search="dapur rasa nusantara kuliner catering makanan">
+
+            <a class="product-image" href="detail-catering.html">
+              <img
+                src="vendor-kuliner.jpg"
+                alt="Sajian kuliner untuk acara"
+                loading="lazy">
+              <span class="image-tag">Kuliner &amp; Catering</span>
+            </a>
+
+            <div class="product-content">
+              <h3>Dapur Rasa Nusantara</h3>
+              <p class="location">Bandung, Jawa Barat</p>
+              <p class="description">
+                Menu rumahan untuk setiap perayaan.
+              </p>
+
+              <div class="product-bottom">
+                <strong>
+                  Mulai Rp35.000 <small>/ porsi</small>
+                </strong>
+                <a href="detail-catering.html">Detail ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- VENDOR 2 R.Kai-->
+          <article
+            class="product-card"
+            data-category="Dekorasi"
+            data-location="Jakarta"
+            data-search="ruang rangkai dekorasi bunga dekor">
+
+            <a class="product-image" href="detail-dekorasi.html">
+              <img
+                src="vendor-dekorasi.avif"
+                alt="Dekorasi acara"
+                loading="lazy">
+              <span class="image-tag">Dekorasi</span>
+            </a>
+
+            <div class="product-content">
+              <h3>Ruang Rangkai</h3>
+              <p class="location">Jakarta Selatan</p>
+              <p class="description">
+                Dekorasi hangat untuk momen spesial.
+              </p>
+
+              <div class="product-bottom">
+                <strong>
+                  Mulai Rp1.500.000 <small>/ paket</small>
+                </strong>
+                <a href="detail-dekorasi.html">Detail ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- VENDOR 3 V.K-->
+          <article
+            class="product-card"
+            data-category="Produk UMKM"
+            data-location="Yogyakarta"
+            data-search="karya kerajinan tangan souvenir anyaman">
+
+            <a class="product-image" href="detail-kerajinan.html">
+              <img
+                src="vendor-umkm.jpg"
+                alt="Kerajinan tangan lokal"
+                loading="lazy">
+              <span class="image-tag">Produk UMKM</span>
+            </a>
+
+            <div class="product-content">
+              <h3>Karya Kerajinan Tangan</h3>
+              <p class="location">Yogyakarta</p>
+              <p class="description">
+                Suvenir buatan tangan, penuh cerita.
+              </p>
+
+              <div class="product-bottom">
+                <strong>
+                  Mulai Rp25.000 <small>/ produk</small>
+                </strong>
+                <a href="detail-kerajinan.html">Detail ↗</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- EMPTY STATE -->
+        <p class="empty-state" id="empty-state" hidden>
+          Belum ada mitra yang sesuai.
+          Coba ubah kata kunci atau filter.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            event<span>sync</span>
+          </a>
+          <p>
+            Menghubungkan usaha lokal<br>
+            dengan momen istimewamu.
+          </p>
+        </div>
+
+        <div>
+          <strong>Jelajahi</strong>
+          <a href="vendor.html">Direktori UMKM &amp; Vendor</a>
+          <a href="perlengkapan.html">Penyewaan Perlengkapan</a>
+        </div>
+
+        <div>
+          <strong>EventSync</strong>
+          <a href="tentang.html">Profil EventSync</a>
+          <a href="tentang.html#layanan">Informasi Layanan</a>
+        </div>
+
+        <div>
+          <strong>Hubungi Kami</strong>
+          <a
+            href="https://wa.me/6285778013564"
+            target="_blank"
+            rel="noopener noreferrer">
+            WhatsApp ↗
+          </a>
+          <a href="mailto:halo@eventsync.id">Email ↗</a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 EventSync. Bersama, dukung usaha lokal.</span>
+        <span>Konten mitra dan harga merupakan contoh.</span>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
