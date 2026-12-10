@@ -837,8 +837,8 @@ img {
     .hero-visual img {
     display: block;
     width: 100%;
-    height: auto;
-    object-fit: contain;
+    height: 420px;
+    object-fit: cover;
     object-position: center;
     border-radius: 17px;
 }
@@ -1014,5 +1014,21 @@ img {
 
     .detail-image img {
         height: 220px;
+    }
+}
+@media (max-width: 991px) {
+    .hero-visual img {
+        height: auto;
+        max-height: 380px;
+        object-fit: contain;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-visual img {
+        width: 100%;
+        height: auto;
+        max-height: none;
+        object-fit: contain;
     }
 }
