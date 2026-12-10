@@ -180,12 +180,21 @@ select {
     position: relative;
 }
 
-.hero-visual img {
+hero-visual {
     width: 100%;
-    height: 300px;
+    max-width: 520px;
+    margin-left: auto;
+}
+
+.hero-visual img {
+    display: block;
+    width: 100%;
+    height: 350px;
     object-fit: cover;
+    object-position: center;
     border-radius: 17px;
 }
+
 
 .floating-note {
     position: absolute;
