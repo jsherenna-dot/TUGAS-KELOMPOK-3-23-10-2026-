@@ -828,9 +828,12 @@ img {
     }
 
     .hero-visual {
-        max-width: 100%;
-        margin: 0;
-    }
+    position: relative;
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+    min-width: 0;
+}
 
     .hero-visual img {
     display: block;
