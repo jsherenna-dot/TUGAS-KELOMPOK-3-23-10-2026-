@@ -216,7 +216,7 @@ img {
 .hero-visual img {
     display: block;
     width: 100%;
-    height: 420px;
+    height: 350px;
     object-fit: cover;
     object-position: center;
     border-radius: 17px;
@@ -833,13 +833,13 @@ img {
     }
 
     .hero-visual img {
-<<<<<<< HEAD
-        height: 260px;
-=======
-        height: 240px;
-        width: 100%;
->>>>>>> 2ed5a4c324b41f17f5b263f599a82c75225b6beb
-    }
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 17px;
+}
 
     .floating-note {
         left: 9px;
