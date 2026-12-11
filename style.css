@@ -46,7 +46,7 @@ img {
     margin: auto;
 }
 
-/* HEADER */
+
 
 .site-header {
     height: 76px;
@@ -105,7 +105,7 @@ img {
     margin: 5px;
 }
 
-/* BUTTON */
+
 
 .button {
     display: inline-flex;
@@ -139,7 +139,7 @@ img {
     color: var(--navy);
 }
 
-/* HERO / BERANDA */
+
 
 .hero {
     background: var(--cream);
